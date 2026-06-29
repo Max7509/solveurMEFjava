@@ -1,4 +1,4 @@
-Code ecrit en java sur et pour l'IDE processing. Il permet de dessiner un contour, de mailler sa surface et d'appliquer des forces nodales pour resoudre les equations de déformations élastiques linéaires.
+Code ecrit en java sur et pour l'IDE processing. Il permet de dessiner un contour, de mailler sa surface et d'appliquer des forces nodales pour resoudre les equations de déformations élastiques linéaires. Le rapport PDF en parle plus en détail
 
 Pour l'utilisation:
 
