@@ -14,10 +14,11 @@ double selectNoeud;
 double E=100000, nu=0.5, a=0.99,e=1;
 float coefDefo = 1;
 Geometrie geom = new Geometrie(E,nu,e,a);
+PVector Pression = new PVector(30, 0);
 
 void setup() {
-  //fullScreen();
-  size(500,500);
+  fullScreen();
+  //size(500,500);
   
   outils.add(new Outil('N')); // Neutre
   outils.add(new Outil('A')); // Ajout de sommets

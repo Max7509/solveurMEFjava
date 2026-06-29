@@ -47,7 +47,7 @@ void ajoutForceNodale(){
 }void ajoutPressionNodale(){
   for(Noeud n : geom.maillage.sommets){
     if(dist(mouseX, mouseY, n.pos.x, n.pos.y) < selectNoeud){
-      n.force = new PVector(20,5);
+      n.force = Pression;
     }
   }
 }
@@ -207,6 +207,9 @@ void keyPressed(){
       break;
     case LEFT:
       nMaille --;
+      break;
+    case 'p':
+      Pression = new PVector(0,30);
       break;
   }
 }
